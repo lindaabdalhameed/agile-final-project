@@ -1,10 +1,6 @@
 ---
 name: User Story
 about: A standard user story template
-title: ''
-labels: ''
-assignees: ''
-
 ---
 
 ## User Story
